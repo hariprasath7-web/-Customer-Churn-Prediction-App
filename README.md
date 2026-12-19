@@ -85,6 +85,17 @@ The dataset contains customer information such as age, monthly charges, tenure, 
 
 This project uses a very small sample dataset. Predictions are intended for educational demonstration and should not be treated as reliable real-world customer decisions.
 
+## 📸 Application Screenshots
+
+### Homepage
+![Homepage](Screenshot%202026-12-19%20195131.png)
+
+### Prediction Result
+![Prediction Result](Screenshot%202026-12-19%20195154.png)
+
+## 🌐 Live Application
+[Click here to try Customer Churn Prediction](https://customer-churn-hariprasath.streamlit.app/)
+
 ## 👨‍💻 Author
 
 **Hariprasath R**
